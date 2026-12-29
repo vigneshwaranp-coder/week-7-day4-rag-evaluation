@@ -1,0 +1,6 @@
+question_id,question,source_hit_at_5,failure_type,first_improvement_to_try,latency_ms
+G15,What sick leave allowance applies and when must a certificate be provided?,False,retrieval failure,"Improve query matching, query expansion or chunk coverage.",1.087
+G17,What must happen before a business trip and how early should the request be made?,False,retrieval failure,"Improve query matching, query expansion or chunk coverage.",0.576
+G13,Explain the casual leave limit and the notice employees should give before applying.,False,retrieval failure,"Improve query matching, query expansion or chunk coverage.",0.482
+G01,How many casual leave days are provided per calendar year?,True,no detected failure,No immediate change; continue regression monitoring.,1.098
+G16,Describe the remote-work allowance and scheduling requirement.,True,no detected failure,No immediate change; continue regression monitoring.,0.731

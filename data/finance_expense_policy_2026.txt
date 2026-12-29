@@ -1,0 +1,8 @@
+## Expense Deadline
+Policy FIN-EXP-015: Employees must submit expense claims and itemised receipts within 15 calendar days after the trip or expense.
+## Expense Deadline
+Approved claims are normally processed in the next scheduled reimbursement cycle.
+## High Value Expenses
+Any single expense above 5000 rupees requires manager approval and a clear business purpose.
+## High Value Expenses
+Missing receipts must be explained in the expense claim.

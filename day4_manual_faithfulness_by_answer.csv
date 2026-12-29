@@ -1,0 +1,9 @@
+answer_id,question,answer,supported_claims,total_claims,faithfulness
+A01,How many casual leave days?,Employees receive 12 casual leave days per calendar year.,1,1,1.0
+A02,Casual leave limit and notice?,Employees may take up to 3 consecutive casual leave days. Submit a request at least 3 working days in advance.,2,2,1.0
+A03,Sick leave allowance and certificate?,Employees receive 10 sick leave days. A medical certificate is required after more than 2 consecutive working days.,2,2,1.0
+A04,Annual leave and carry forward?,Employees receive 18 annual leave days. Up to 5 unused days may be carried forward with manager approval.,2,2,1.0
+A05,Standard notice period?,The standard notice period is 30 calendar days. A shorter period needs written HR and manager approval.,2,2,1.0
+A06,Work from home rules?,Eligible employees may work from home up to 2 days per week. Requests must be recorded by the previous working day. Remote employees receive 5 extra annual leave days.,2,3,0.6666666666666666
+A07,Expense claim deadline?,Claims and itemised receipts must be submitted within 15 calendar days. Approved claims are processed in the next scheduled cycle. Claims below 5000 rupees are automatically approved.,2,3,0.6666666666666666
+A08,Hotel reimbursement limit?,The hotel limit is 6000 rupees per night before taxes. Exceptions need department-head approval. Employees may claim two free personal hotel nights.,2,3,0.6666666666666666

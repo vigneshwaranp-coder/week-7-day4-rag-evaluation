@@ -1,0 +1,11 @@
+question,correct_answer,source_document,page,reviewer_name,clear_question_YN,answer_verifiable_YN,peer_comments,review_status
+How many casual leave days are provided per calendar year?,12 casual leave days,['hr_leave_policy_2026.txt'],1.0,,,,,Pending peer review
+What is the maximum number of consecutive casual leave days?,3 consecutive casual leave days,['hr_leave_policy_2026.txt'],1.0,,,,,Pending peer review
+How early should a casual leave request normally be submitted?,At least 3 working days in advance,['hr_leave_policy_2026.txt'],1.0,,,,,Pending peer review
+How many sick leave days are provided each year?,10 sick leave days,['hr_leave_policy_2026.txt'],1.0,,,,,Pending peer review
+When is a medical certificate required for sick leave?,After more than 2 consecutive working days of illness,['hr_leave_policy_2026.txt'],1.0,,,,,Pending peer review
+How many annual leave days are provided per year?,18 annual leave days,['hr_leave_policy_2026.txt'],1.0,,,,,Pending peer review
+How many annual leave days may be carried forward?,Up to 5 days with manager approval,['hr_leave_policy_2026.txt'],1.0,,,,,Pending peer review
+What is the standard employee notice period?,30 calendar days,['hr_leave_policy_2026.txt'],1.0,,,,,Pending peer review
+How many days per week may eligible employees work from home?,Up to 2 days per week with team-lead approval,['hr_remote_work_2026.txt'],1.0,,,,,Pending peer review
+When must remote-work requests be recorded?,By the previous working day,['hr_remote_work_2026.txt'],1.0,,,,,Pending peer review

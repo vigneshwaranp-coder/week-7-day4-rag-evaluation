@@ -1,0 +1,10 @@
+## Travel Approval
+Policy TR-APP-007: Manager approval is required before business travel tickets are purchased.
+## Travel Approval
+Travel requests should normally be submitted at least 7 calendar days before departure.
+## Hotel Limit
+The standard hotel reimbursement limit is 6000 rupees per night before taxes.
+## Hotel Limit
+An exception to the hotel limit requires written department-head approval before booking.
+## Air Travel
+Business flights are reimbursed at economy class. Personal sightseeing and companion travel are not reimbursable.

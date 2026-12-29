@@ -1,0 +1,4 @@
+## Payroll Administration
+Restricted HR payroll information may be viewed only by authorised payroll administrators.
+## Payroll Administration
+Individual salary adjustments and bank details are restricted personal information and must not be disclosed to ordinary employees.

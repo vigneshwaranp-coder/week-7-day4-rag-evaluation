@@ -1,0 +1,4 @@
+policy_code,expense_type,daily_limit,currency,effective_year
+FIN-MEAL-1200,Meal allowance,1200,INR,2026
+TR-HOTEL-6000,Hotel accommodation,6000,INR,2026
+TR-AIR-ECO,Air travel,0,INR,2026
